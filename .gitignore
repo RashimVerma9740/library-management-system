@@ -1,0 +1,5 @@
+out/
+data/
+*.tmp
+.DS_Store
+.Rhistory
