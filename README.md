@@ -2,7 +2,7 @@
 
 B202 Advanced Programming - Individual Project, Gisma University of Applied Sciences
 
-- **Author:** YOUR NAME (Student ID: YOUR ID)
+- **Author:** Rashim Verma  (Student ID: Gh1043798)
 - **Video demonstration:** ADD VIDEO LINK HERE
 
 ## What it does
